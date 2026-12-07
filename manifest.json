@@ -6,7 +6,7 @@
   "scope": "/Kas-pribadi/",
   "display": "standalone",
   "background_color": "#F2F4F1",
-  "theme_color": "#1F4E79",
+  "theme_color": "#F2F4F1",
   "icons": [
     { "src": "icon_512x512.png", "sizes": "512x512", "type": "image/png" }
   ]
